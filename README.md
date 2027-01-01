@@ -1,4 +1,4 @@
-Statistical Rethinking (2026 Edition)
+Statistical Rethinking (2027 Edition)
 ===============
 
 Registration: Is closed, but if you can get to the lecture hall, you are still welcome
@@ -63,7 +63,7 @@ There will be one set of homework problems each week for each section. If you ma
 
 There are 10 weeks of instruction. Links to lecture recordings will appear in this table. Weekly problem sets are assigned each week and due the next week. Late work is always acceptable. But keeping up is in your own interest.
 
-The new lectures for 2026 will appear as links in the table below.
+The new lectures for 2027 will appear as links in the table below.
 
 Section A (Beginner) playlist: <[Section A](https://www.youtube.com/watch?v=ztbYkBPDOgU&list=PLDcUM9US4XdPMtSV81e1R_4B6NugQBvTP)>
 
